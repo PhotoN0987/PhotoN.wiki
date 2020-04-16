@@ -1,7 +1,5 @@
 # Welcome to the PhotoN wiki!
 
-# Welcome to the PhotoN wiki!
-
 ## システム概要
 
 - 画面対応
