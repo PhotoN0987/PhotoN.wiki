@@ -1,6 +1,4 @@
-Welcome to the PhotoN wiki!
-
-# Welcome to the TestPullRequestRepository wiki!
+# Welcome to the PhotoN wiki!
 
 ## システム概要
 
