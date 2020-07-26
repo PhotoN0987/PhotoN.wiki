@@ -1,7 +1,7 @@
 ## 新規ユーザー登録API
 
 - ユーザーが新規登録してきた場合の登録
-  - [URL] POST http://xxx.xxx.xxx.xxx:8888/api/signup
+  - [URL] POST http://xxx.xxx.xxx.xxx:8888/api/v1/users/signup
 
 - パラメータ  
 
@@ -21,7 +21,7 @@
 ## ログイン認証API
 
 - ユーザーの認証API
-  - [URL] GET http://xxx.xxx.xxx.xxx:8888/api/login
+  - [URL] GET http://xxx.xxx.xxx.xxx:8888/api/v1/users/signin
 
 - パラメータ  
 
