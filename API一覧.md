@@ -18,7 +18,7 @@
 |200|登録成功|
 |400|登録失敗(パラメータ不備)|
 
-## ログイン認証API
+## ユーザー認証API
 
 - ユーザーの認証API
   - [URL] GET http://xxx.xxx.xxx.xxx:8888/api/v1/users/signin?email=xxx&password=xxx
