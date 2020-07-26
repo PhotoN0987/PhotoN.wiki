@@ -21,13 +21,13 @@
 ## ログイン認証API
 
 - ユーザーの認証API
-  - [URL] GET http://xxx.xxx.xxx.xxx:8888/api/v1/users/signin
+  - [URL] GET http://xxx.xxx.xxx.xxx:8888/api/v1/users/signin?email=xxx&password=xxx
 
 - パラメータ  
 
 |パラメータ名|内容|
 |--|--|
-|userId |ユーザーのemail|
+|email |ユーザーのemail|
 |password|パスワード|
 
 - レスポンス
